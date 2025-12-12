@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onnutrive - Nuestra Historia</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ asset('/img/favicon.png') }}">
+
+    <!-- Tipografía Profesional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Iconografía de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Estilos personalizados (del sitio original) -->
+    <link rel="stylesheet" href="./css/style_2.css">
+    <!-- <link rel="stylesheet" href="./css/sobre-nosotros.css"> -->
+
+ 
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid" style="max-width: 1140px;">
+            <a class="navbar-brand" href="/">
+                <img id="nav-logo" src="./img/logobanner.png" alt="Onnutrive Logo" style="height: 48px; transition: all 0.3s ease;">
+            </a>
+            <button id="mobile-menu-button" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i id="mobile-menu-icon" class="bi bi-list text-black fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Viandas
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/viandas">Viandas Particulares</a></li>
+                            <li><a class="dropdown-item" href="/viandas-empresas">Viandas para Empresas</a></li>
+
+
+                        </ul>
+                    </li>
+                    
+                    <!-- INICIO DEL CAMBIO: ITEM CON SUBMENÚ (DROPDOWN) -->
+                    <!-- Se utiliza 'data-bs-auto-close="outside"' para que el submenú no se cierre si se hace clic fuera del mismo en desktop -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pastelería
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/budines">Budines</a></li>
+                            <li><a class="dropdown-item" href="/snacks">Snacks</a></li>
+                            <li><a class="dropdown-item" href="/postres">Postres</a></li>
+
+                        </ul>
+                    </li>
+                    <!-- FIN DEL CAMBIO -->
+
+
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/planes">Planes</a></li>
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/sobre-nosotros">Sobre Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/eventos-empresas">Eventos </a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+                 <div class="d-lg-none text-center pt-3">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-about">
+        <div class="container animate-on-scroll">
+            <h2 class="section-title" style="color: white; border-color: white;">Nacimos de una historia,<br>crecimos con una pasión.</h2>
+            <p class="mt-4 fs-5 lh-lg " style="color: white;">Conoce el viaje de Onnutrive: una transformación personal que se convirtió en una misión por el bienestar colectivo.</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN FUNDADORA -->
+        <section class="py-5 position-relative overflow-hidden">
+             <img src="./img/hojas-sin-fondo.png" alt="decoracion" class="decorative-element anim-float-rotate d-none d-lg-block" style="width: 250px; top: 10%; left: -5%; opacity: 0.5;" data-speed="-1">
+             <img src="./img/sandia-sin-fondo.png" alt="decoracion" class="decorative-element anim-float d-none d-lg-block" style="width: 150px; bottom: 5%; right: -3%;" data-speed="1.5">
+            <div class="container" style="max-width: 960px;">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 animate-on-scroll">
+                        <img src="./img/marce.png" alt="Marcela Robledo, fundadora de Onnutrive" class="img-fluid rounded-4 shadow-lg" style="width: 400px;">
+                    </div>
+                    <div class="col-lg-6 animate-on-scroll" style="animation-delay: 0.1s;">
+                        <h2 class="section-title">El Origen de Nuestra Pasión</h2>
+                        <p class="mt-4 fs-5 lh-lg text-secondary">
+                            Onnutrive nace de la profunda transformación de su fundadora, <strong>Marcela Robledo</strong>. Abogada de profesión, su vida dio un giro inesperado al ser diagnosticada de cáncer.
+                        </p>
+                        <p class="fs-5 lh-lg text-secondary">
+                            Durante su tratamiento, descubrió el impacto crucial de la alimentación en la salud. Esta experiencia no solo la llevó a la recuperación, sino que encendió una pasión por la nutrición consciente que se convertiría en el corazón de nuestra empresa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LÍNEA DE TIEMPO -->
+        <section class="timeline-section position-relative overflow-hidden">
+             <img src="./img/general-sin-fondo.png" alt="decoracion" class="decorative-element anim-float d-none d-lg-block" style="width: 200px; top: 20%; right: 5%; transform: rotate(25deg);" data-speed="2">
+             <img src="./img/hoja-completa.png" alt="decoracion" class="decorative-element anim-float-rotate d-none d-lg-block" style="width: 180px; bottom: 15%; left: 2%;" data-speed="-1.5">
+            <div class="container">
+                <div class="text-center mb-5 pb-4">
+                     <h2 class="section-title animate-on-scroll">Nuestra Trayectoria</h2>
+                     <p class="section-subtitle animate-on-scroll">Un camino de crecimiento constante, siempre con el mismo objetivo: tu bienestar.</p>
+                </div>
+
+                <!-- ITEM 2013 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2013</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">El Comienzo</h3>
+                        <p>Marcela Robledo toma las riendas de un pequeño negocio de viandas, elaborando 70 platos diarios enfocados en clientes con patologías específicas. Nace el germen de Onnutrive.</p>
+                    </div>
+                </div>
+
+                <!-- ITEM 2014 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2014</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Ampliando Horizontes</h3>
+                        <p>Se incorpora la primera nutricionista. La oferta se expande para incluir viandas saludables para todo tipo de personas, marcando el inicio del servicio a empresas.</p>
+                    </div>
+                </div>
+
+                <!-- ITEM 2017 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2017</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Salto Tecnológico y de Producto</h3>
+                        <p>Adquirimos un horno de última tecnología, lanzamos nuestra línea de snacks saludables y desarrollamos un sistema informático propio para optimizar la producción.</p>
+                    </div>
+                </div>
+
+                <!-- ITEM 2019 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2019</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Nace una Marca</h3>
+                        <p>Adoptamos oficialmente el nombre que hoy nos define: <strong>Onnutrive</strong>. Una nueva identidad para reflejar nuestra misión y crecimiento.</p>
+                    </div>
+                </div>
+                
+                <!-- ITEM 2020 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Un Nuevo Hogar</h3>
+                        <p>Nos trasladamos a nuestra planta actual de más de 300 m², un espacio diseñado para potenciar nuestra capacidad productiva y mejorar nuestras áreas comerciales.</p>
+                    </div>
+                </div>
+
+                <!-- ITEM HOY -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">Hoy</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Presente y Futuro</h3>
+                        <p>Con un equipo de 25 colaboradores, elaboramos más de 400 viandas diarias. Seguimos innovando y buscando nuevos mercados para llevar bienestar a más personas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+                <div class="text-center mt-2 mb-5 pb-4">
+                     <h2 class="section-title animate-on-scroll">Nuestro Proceso</h2>
+                </div>
+        <section class="hero-video-background">
+            <video playsinline autoplay muted loop controls id="bgvideo">
+                <source src="./img/videos/proceso.mp4" type="video/mp4">
+            </video>
+          
+            <div class="hero-content text-center"></div>
+        </section>
+
+        <!-- MISIÓN, VISIÓN Y VALORES -->
+        <section class="py-5 values-section position-relative overflow-hidden">
+            <img src="./img/hojas-sin-fondo.png" alt="decoracion" class="decorative-element d-none d-lg-block" style="width: 300px; bottom: -10%; right: -5%; transform: rotate(-20deg); opacity: 0.6;" data-speed="1">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-6 animate-on-scroll">
+                        <h2 class="section-title">Nuestra Filosofía</h2>
+                        <p class="fs-5 mt-3 text-secondary">Somos más que una empresa de alimentos. Somos un equipo comprometido con mejorar la calidad de vida de nuestros clientes a través de una alimentación saludable, confiable y deliciosa.</p>
+                        <h3 class="mt-4" style="color: var(--brand-green); font-family: var(--font-title); font-weight: 700;">Misión</h3>
+                        <p class="text-secondary">Brindar un servicio integral de alimentación saludable para generar bienestar y mejorar la calidad de vida de los consumidores.</p>
+                        <h3 class="mt-4" style="color: var(--brand-green); font-family: var(--font-title); font-weight: 700;">Visión</h3>
+                        <p class="text-secondary">Ser la empresa líder en la región, reconocida por nuestra calidad, confiabilidad y responsabilidad social.</p>
+                    </div>
+                    <div class="col-lg-6 animate-on-scroll" style="animation-delay: 0.1s;">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="value-card h-100">
+                                    <i class="bi bi-heart-pulse-fill"></i>
+                                    <h4 class="mt-3">Nutrición y Salud</h4>
+                                    <p class="text-secondary small">La base de todo lo que hacemos.</p>
+                                </div>
+                            </div>
+                             <div class="col-md-6">
+                                <div class="value-card h-100">
+                                    <i class="bi bi-patch-check-fill"></i>
+                                    <h4 class="mt-3">Calidad</h4>
+                                    <p class="text-secondary small">Ingredientes frescos y procesos cuidados.</p>
+                                </div>
+                            </div>
+                             <div class="col-md-6">
+                                <div class="value-card h-100">
+                                    <i class="bi bi-lightbulb-fill"></i>
+                                    <h4 class="mt-3">Innovación</h4>
+                                    <p class="text-secondary small">Buscamos constantemente nuevas formas de nutrirte.</p>
+                                </div>
+                            </div>
+                             <div class="col-md-6">
+                                <div class="value-card h-100">
+                                    <i class="bi bi-shield-shaded"></i>
+                                    <h4 class="mt-3">Transparencia</h4>
+                                    <p class="text-secondary small">Comunicación honesta y procesos claros.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="text-white py-5">
+            <div class="container text-center" style="max-width: 768px;">
+                <h2 class="section-title text-white animate-on-scroll">¿Listo para sumarte a nuestra comunidad?</h2>
+                <p class="section-subtitle text-light animate-on-scroll mt-4">Empieza a disfrutar de una alimentación que activa tu vida. <br> Hablemos para encontrar el plan perfecto para ti.</p>
+                <div class="mt-5 animate-on-scroll">
+                    <a href="https://wa.me/542645820093?text=Hola%20Onnutrive%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20viandas%20y%20planes." target="_blank" class="cta-button-whatsapp">
+                        <i class="bi bi-whatsapp me-3"></i>
+                        Pedir por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container py-5">
+            <div class="row g-4 text-center text-lg-start">
+                <div class="col-lg-3 col-md-6">
+                    <img src="./img/logobanner.png" alt="Onnutrive Logo Color" style="height: 48px;" class="mx-auto mx-lg-0">
+                    <p class="mt-3 text-secondary">Alimentos que activan.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="/sobre-nosotros">Quiénes Somos</a></li>
+                        <li><a href="/viandas">Viandas</a></li>
+                        <li><a href="/planes">Planes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Contacto</h4>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>Paula Albarracín 743 sur, San Juan</li>
+                        <li><i class="bi bi-whatsapp me-2"></i>264 582 0093</li>
+                    </ul>
+                    <div class="mt-3">
+                        <a href="#" class="social-icon me-2"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top mt-5 pt-4 text-center text-secondary small">
+                <p>&copy; <span id="year"></span> Onnutrive. Todos los derechos reservados.</p>
+                    <p class="mt-1">Desarrollado por <a href="http://grupoxamanen.com.ar" target="_blank">Grupo Xamanen</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Scripts Personalizados -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+             // --- Script para Animaciones al Hacer Scroll ---
+             const navbar = document.getElementById('navbar');
+            const navLogo = document.getElementById('nav-logo');
+            const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+            const logoBlanco = './img/logo-blanco.png';
+            const logoColor = './img/logobanner.png';
+
+            // --- Script para Navbar con Scroll ---
+            function handleNavScroll() {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                    navLogo.src = logoColor;
+                    mobileMenuIcon.classList.remove('text-white');
+                    mobileMenuIcon.classList.add('text-success');
+                } else {
+                    navbar.classList.remove('scrolled');
+                    navLogo.src = logoBlanco;
+                    mobileMenuIcon.classList.add('text-white');
+                    mobileMenuIcon.classList.remove('text-success');
+                }
+            }
+            window.addEventListener('scroll', handleNavScroll);
+            handleNavScroll(); // Ejecutar al cargar
+             const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            // Cierre del menú móvil al hacer clic en un enlace
+            const navLinks = document.querySelectorAll('#navbarNav .nav-link:not(.dropdown-toggle), #navbarNav .dropdown-item'); 
+            const navCollapse = document.querySelector('.navbar-collapse.collapse');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                   // Solo cerramos el colapso si el elemento no es un dropdown toggle
+                   if (!link.classList.contains('dropdown-toggle') && navCollapse.classList.contains('show')) {
+                        new bootstrap.Collapse(navCollapse).hide();
+                   }
+                });
+            });
+     
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+
+            // --- Script para Parallax en elementos decorativos ---
+            const decorativeElements = document.querySelectorAll('.decorative-element');
+            window.addEventListener('scroll', () => {
+                const scrollY = window.scrollY;
+                decorativeElements.forEach(el => {
+                    const rect = el.parentElement.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        const speed = el.dataset.speed || 1;
+                        const yPos = -(scrollY * speed / 20);
+                        const initialTransform = el.style.transform.replace(/translateY\([^)]+\)/g, '').trim();
+                        el.style.transform = `${initialTransform} translateY(${yPos}px)`;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

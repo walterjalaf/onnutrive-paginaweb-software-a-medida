@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onnutrive - Alimentos que Activan</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ asset('/img/favicon.png') }}">
+
+    <!-- Tipografía Profesional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Iconografía de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="{{ asset('/css/style_2.css') }}"> <!-- VERSIÓN 2-->
+    
+   
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid" style="max-width: 1140px;">
+            <a class="navbar-brand" href="#">
+                <img id="nav-logo" src="./img/logo-blanco.png" alt="Onnutrive Logo" style="height: 48px; transition: all 0.3s ease;">
+            </a>
+            <button id="mobile-menu-button" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i id="mobile-menu-icon" class="bi bi-list text-white fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Viandas
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/viandas">Viandas Particulares</a></li>
+                            <li><a class="dropdown-item" href="/viandas-empresas">Viandas para Empresas</a></li>
+                            
+                            
+                        </ul>
+                    </li>
+                    
+                    <!-- INICIO DEL CAMBIO: ITEM CON SUBMENÚ (DROPDOWN) -->
+                    <!-- Se utiliza 'data-bs-auto-close="outside"' para que el submenú no se cierre si se hace clic fuera del mismo en desktop -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pastelería
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/budines">Budines</a></li>
+                            <li><a class="dropdown-item" href="/snacks">Snacks</a></li>
+                            <li><a class="dropdown-item" href="/postres">Postres</a></li>
+                            
+                        </ul>
+                    </li>
+                    <!-- FIN DEL CAMBIO -->
+
+                   
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/planes">Planes</a></li>
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/eventos-empresas">Eventos </a></li>
+                    <li class="nav-item"><a class="nav-link mx-3 " href="/sobre-nosotros">Sobre Nosotros</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+                 <div class="d-lg-none text-center pt-3">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-video-background">
+        <video playsinline autoplay muted loop id="bgvideo">
+            <source src="./img/videos/proceso_cortito.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+       
+    </header>
+
+    <div class="main-content-wrapper">
+        <main>
+            <!-- SECCIÓN "ALIMENTOS QUE ACTIVAN" -->
+            <section id="activan" class="py-5" style=" background-image: url('./img/melamina2.png'); background-size: cover;">
+                <div class="container" >
+                    <div class="row align-items-center justify-content-center text-center text-lg-start g-5">
+                        <div class="col-auto animate-on-scroll">
+                            <img src="./img/enchufe-sin-fondo.png" alt="Plato de comida saludable flotando"  class="rounded-full animate-float activan-img" >
+                        </div>
+                        <div class="col-lg-4 animate-on-scroll" style="animation-delay: 2s;">
+                            <h2 class="activan-text font-title fw-bolder lh-1">
+                                <span class="alimentos-text">Alimentos Que</span>
+                                <span class="text-gold">Activan</span>
+                            </h2>
+                        </div>
+                     
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIONES DE SERVICIOS -->
+            <div id="viandas" class="showcase-section"    >
+                <div class="container position-relative">
+                    <!-- Elementos decorativos para Viandas -->
+                    <img src="./img/sandia-sin-fondo.png"  alt="tomate" class="decorative-element anim-float" style="width: 200px; top: -5%; left: -8%;"  data-speed="2">
+                    <img src="./img/hoja-completa.png" alt="romero" class="decorative-element anim-float-rotate d-none d-lg-block" style="width: 220px; top: -5%; left: -8%;" data-speed="-3.5">
+                    <img src="./img/hojas-sin-fondo.png"  alt="tenedor" class="decorative-element d-none d-lg-block" style="width: 500px; bottom: -55%; right: -5%; transform: rotate(25deg);" data-speed="2">
+
+                    <!-- Tarjeta 1 VIANDAS -->
+                    <div class="showcase-container animate-on-scroll">
+                        <div class="showcase-image">
+                            <img src="./img/patamuslo.png" alt="Plato de vianda saludable con ensalada y pollo">
+                        </div>
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Viandas</h2>
+                            <p class="showcase-subtitle">Frescas, elaboradas día a día con alimentos reales.</p>
+                            <ul class="showcase-list">
+                                <li><i class="bi bi-basket2-fill"></i> Bajas en sodio y harinas refinadas</li>
+                                <li><i class="bi bi-shield-check"></i>Preparación al horno, nada frito</li>
+                                <li><i class="bi bi-fire"></i> Ricas y abundantes</li>
+                                <li><i class="bi bi-truck"></i> Directo a la puerta de tu casa</li>
+                            </ul>
+                            <div class="mt-5 text-center animate-on-scroll">
+                                <a href="/viandas" class="cta-button">Ver viandas</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="pasteleria" class="showcase-section" style="background-color: rgba(253, 250, 245, 0.7);">
+                 <div class="container position-relative">
+                    <!-- Elementos decorativos para Pastelería -->
+                    <img src="./img/hojas-sin-fondo.png"  alt="tenedor" class="decorative-element d-none d-lg-block" style="width: 500px; bottom: -55%; right: -5%; transform: rotate(25deg);" data-speed="1">
+                    <img src="./img/general-sin-fondo.png"  alt="tenedor" class="decorative-element  d-none d-lg-block" style="width: 500px; top: -75%; left: -8%;" data-speed="-1.5">
+
+                    <img src="./img/sandia-sin-fondo.png"  alt="pimiento rojo" class="decorative-element anim-float d-none d-lg-block" style="width: 120px; top: -10%; right: -5%;" data-speed="2.5">
+                    <img src="./img/hoja-completa.png"  alt="pimiento rojo" class="decorative-element anim-float d-none d-lg-block" style="width: 220px; top: -10%; right: -5%;  transform: rotate(-90deg);" data-speed="2.5">
+
+
+                    <img src="./img/sandia-sin-fondo.png"  alt="hoja de menta" class="decorative-element anim-float-rotate" style="width: 100px; bottom: 10%; left: -5%;" data-speed="-1">
+                    <img src="./img/hoja-completa.png"  alt="cuchillo" class="decorative-element d-none d-lg-block" style="width: 150px; top: 40%; right: 45%; transform: rotate(-20deg);" data-speed="-2">
+
+                    <!-- Tarjeta 2 PASTELERÍA -->
+                    <div class="showcase-container showcase-container--reverse animate-on-scroll">
+                        <div class="showcase-image">
+                            <img src="./img/alfajores.png" alt="Pastelería saludable">
+                        </div>
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Pastelería</h2>
+                            <p class="showcase-subtitle">Date un gusto sin culpa</p>
+                            <ul class="showcase-list">
+                                <li><i class="bi bi-lightning-charge-fill"></i> Energía para tus pausas activas</li>
+                                <li><i class="bi bi-palette-fill"></i>Ideales para completar tú dieta</li>
+                                <li><i class="bi bi-tree-fill"></i> Elaborados con productos naturales</li>
+                                <li><i class="bi bi-bicycle"></i>Linea integral y línea Keto</li>
+                            </ul>
+                            <div class="mt-5 text-center animate-on-scroll">
+                                <a href="/snacks" class="cta-button">Ver catálogo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN DE PLANES REDISEÑADA -->
+            <section id="planes" class="showcase-section" style="background-color: var(--brand-cream);">
+                <div class="container ">
+                    <img src="./img/general-sin-fondo.png"  alt="tenedor" class="decorative-element  d-none d-lg-block" style="width: 300px; bottom: -5%; left: -8%;" data-speed="-1.5">
+                    <img src="./img/hojas-sin-fondo.png"  alt="tenedor" class="decorative-element d-none d-lg-block" style="width: 400px; bottom: -55%; right: -5%; transform: rotate(25deg);" data-speed="1">
+                    <div class="row align-items-center g-5">
+                        <!-- Columna de Contenido de Texto -->
+                        <div class="col-lg-5 text-center text-lg-start animate-on-scroll">
+                            <h2 class="section-title">Tu Bienestar, Nuestro Plan</h2>
+                            <p class="section-subtitle mx-auto ms-lg-0">
+                                Ya sea que busques energía para tus entrenamientos, mejorar tu alimentación diaria o un plan específico para tus objetivos, tenemos una solución deliciosa y nutritiva para ti.
+                            </p>
+                            <div class="mt-4 pt-2">
+                                <a href="/planes" class="cta-button">Ver Planes</a>
+                            </div>
+                        </div>
+            
+                        <!-- Columna del Collage de Imágenes -->
+                        <div class="col-lg-7 animate-on-scroll" style="animation-delay: 0.1s;">
+                            <div class="plans-collage">
+                                <div class="collage-item item-1">
+                                    <img src="./img/planes/p4.jpeg" alt="Plato saludable con quinoa y aguacate">
+                                </div>
+                                <div class="collage-item item-2">
+                                    <img src="./img/planes/p2.jpeg" alt="Pancakes saludables con frutas">
+                                </div>
+                                <div class="collage-item item-3">
+                                    <img src="./img/planes/p3.jpeg" alt="Salmón a la parrilla con espárragos">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN "QUIÉNES SOMOS" -->
+            <section id="nosotros" class="py-5" style="background-color: rgba(253, 250, 245, 0.7);">
+                <div class="container" style="max-width: 960px;">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-6 animate-on-scroll">
+                            <img src="./img/equipo.jpg"  alt="El equipo de Onnutrive" class="img-fluid rounded-4 shadow-lg">
+                        </div>
+                        <div class="col-lg-6 animate-on-scroll" style="animation-delay: 0.1s;">
+                            <h2 class="section-title">Nuestro Equipo, Nuestra Pasión</h2>
+                            <p class="mt-4 fs-5 lh-lg text-secondary">Somos una empresa dedicada a mejorar el bienestar a través de la alimentación. Cada plato es preparado con dedicación, combinando la ciencia de la nutrición con el arte de la buena cocina.</p>
+                            <div class="mt-4">
+                                <a href="/sobre-nosotros" class="cta-button-secondary">Nuestra Historia</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            
+            <!-- SECCIÓN CONTACTO -->
+            <section id="contacto" class="text-white py-5">
+                <div class="container text-center" style="max-width: 768px;">
+                    <h2 class=" animate-on-scroll" style="color: white;">Activa tu bienestar hoy</h2>
+                    <p class="section-subtitle text-light animate-on-scroll mt-4">¿Listo para empezar a comer rico y saludable? <br> Toca el botón para chatear con nosotros y hacer tu pedido.</p>
+                    <div class="mt-5 animate-on-scroll">
+                        <a href="https://wa.me/542645820093?text=Hola%20Onnutrive%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20viandas%20y%20planes." target="_blank" class="cta-button-whatsapp">
+                            <i class="bi bi-whatsapp me-3"></i>
+                            Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container py-5">
+                <div class="row g-4 text-center text-lg-start">
+                    <div class="col-lg-3 col-md-6">
+                        <img src="./img/logobanner.png" alt="Onnutrive Logo Color" style="height: 48px;" class="mx-auto mx-lg-0">
+                        <p class="mt-3 text-secondary">Alimentos que activan.</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Explorar</h4>
+                        <ul class="footer-links">
+                            <li><a href="/sobre-nosotros">Quiénes Somos</a></li>
+                            <li><a href="/viandas">Viandas</a></li>
+                            <li><a href="/planes">Planes</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Legal</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Términos y Condiciones</a></li>
+                            <li><a href="#">Política de Privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Contacto</h4>
+                        <ul class="footer-links">
+                            <li><i class="bi bi-geo-alt-fill me-2"></i>Paula Albarracín 743 sur, San Juan</li>
+                            <li><i class="bi bi-whatsapp me-2"></i>264 582 0093</li>
+                        </ul>
+                        <div class="mt-3">
+                            <a href="#" class="social-icon me-2"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-top mt-5 pt-4 text-center text-secondary small">
+                    <p>&copy; <span id="year"></span> Onnutrive. Todos los derechos reservados.</p>
+                    <p class="mt-1">Desarrollado por <a href="http://grupoxamanen.com.ar" target="_blank">Grupo Xamanen</a></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ************ INICIO DE SCRIPTS ************ -->
+
+    <!-- 1. Bootstrap JS Bundle: ESTE ES CRÍTICO PARA QUE EL DROPDOWN FUNCIONE -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- 2. Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- 3. Scripts Personalizados -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+// --- DATOS DE LOS PLANES (Aumentados para llenar las 2 filas) ---
+const planData = [
+    { nombre: 'Plan Fitness Plus', img: 'https://placehold.co/400x550/e73940/ffffff?text=Plan+1', wsp: 'https://wa.me/5492640000001' },
+    { nombre: 'Plan Insuficiencia Renal', img: 'https://placehold.co/400x550/0a4735/ffffff?text=Plan+2', wsp: 'https://wa.me/5492640000002' },
+    { nombre: 'Plan Fitness', img: 'https://placehold.co/400x550/e0c181/000000?text=Plan+3', wsp: 'https://wa.me/5492640000003' },
+    { nombre: 'Plan Hiperproteico', img: 'https://placehold.co/400x550/6c757d/ffffff?text=Plan+4', wsp: 'https://wa.me/5492640000004' },
+    { nombre: 'Plan Balanceado', img: 'https://placehold.co/400x550/f0ad4e/ffffff?text=Plan+5', wsp: 'https://wa.me/5492640000005' },
+    { nombre: 'Descenso Graso', img: 'https://placehold.co/400x550/5cb85c/ffffff?text=Plan+6', wsp: 'https://wa.me/5492640000006' },
+    { nombre: 'Aumento Muscular', img: 'https://placehold.co/400x550/5bc0de/ffffff?text=Plan+7', wsp: 'https://wa.me/5492640000007' },
+    { nombre: 'Plan Vegetariano', img: 'https://placehold.co/400x550/337ab7/ffffff?text=Plan+8', wsp: 'https://wa.me/5492640000008' },
+    { nombre: 'Plan Mantenimiento', img: 'https://placehold.co/400x550/e73940/ffffff?text=Plan+9', wsp: 'https://wa.me/5492640000009' },
+    { nombre: 'Plan Keto', img: 'https://placehold.co/400x550/0a4735/ffffff?text=Plan+10', wsp: 'https://wa.me/5492640000010' },
+    { nombre: 'Plan Anti-inflamatorio', img: 'https://placehold.co/400x550/e0c181/000000?text=Plan+11', wsp: 'https://wa.me/5492640000011' },
+    { nombre: 'Plan Vegano', img: 'https://placehold.co/400x550/6c757d/ffffff?text=Plan+12', wsp: 'https://wa.me/5492640000012' },
+];
+
+// --- INICIALIZACIÓN DE MODAL ---
+// Se comentó o eliminó código no utilizado relacionado con Swiper y modales 
+// para evitar posibles errores, ya que la lógica de planes no está en esta página.
+/*
+const planModal = new bootstrap.Modal(document.getElementById('planModal'));
+const modalImage = document.getElementById('modalPlanImage');
+const modalButton = document.getElementById('modalWspButton');
+
+function openModal(plan) {
+    modalImage.src = plan.img;
+    modalButton.href = plan.wsp;
+    planModal.show();
+}
+
+const hybridWrapperTop = document.querySelector('.hybridCarouselTop .swiper-wrapper');
+const hybridWrapperThumbs = document.querySelector('.hybridCarouselThumbs .swiper-wrapper');
+
+planData.forEach(plan => {
+    // Código de inicialización de Swiper
+});
+
+const hybridThumbs = new Swiper(".hybridCarouselThumbs", {
+    // Configuración de Swiper
+});
+
+new Swiper(".hybridCarouselTop", {
+    // Configuración de Swiper
+    thumbs: { swiper: hybridThumbs, },
+});
+*/
+});
+        document.addEventListener('DOMContentLoaded', () => {
+            const navbar = document.getElementById('navbar');
+            const navLogo = document.getElementById('nav-logo');
+            const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+            const logoBlanco = './img/logo-blanco.png';
+            const logoColor = './img/logobanner.png';
+
+            // --- Script para Navbar con Scroll ---
+            function handleNavScroll() {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                    navLogo.src = logoColor;
+                    mobileMenuIcon.classList.remove('text-white');
+                    mobileMenuIcon.classList.add('text-success');
+                } else {
+                    navbar.classList.remove('scrolled');
+                    navLogo.src = logoBlanco;
+                    mobileMenuIcon.classList.add('text-white');
+                    mobileMenuIcon.classList.remove('text-success');
+                }
+            }
+            window.addEventListener('scroll', handleNavScroll);
+            handleNavScroll(); // Ejecutar al cargar
+
+            // --- Cierre del menú móvil al hacer clic en un enlace ---
+            // Se incluye .dropdown-item para cerrar el menú al hacer clic en un sub-item
+            const navLinks = document.querySelectorAll('#navbarNav .nav-link:not(.dropdown-toggle), #navbarNav .dropdown-item'); 
+            const navCollapse = document.querySelector('.navbar-collapse.collapse');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                   // Solo cerramos el colapso si el elemento no es un dropdown toggle
+                   if (!link.classList.contains('dropdown-toggle') && navCollapse.classList.contains('show')) {
+                        new bootstrap.Collapse(navCollapse).hide();
+                   }
+                });
+            });
+
+            // --- Script para Animaciones al Hacer Scroll ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+            
+            // --- Script para Parallax en elementos decorativos ---
+            const decorativeElements = document.querySelectorAll('.decorative-element');
+            window.addEventListener('scroll', () => {
+                const scrollY = window.scrollY;
+                decorativeElements.forEach(el => {
+                    // Solo aplicar parallax si el elemento está visible o cerca de estarlo
+                    const rect = el.parentElement.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        const speed = el.dataset.speed;
+                        const yPos = -(scrollY * speed / 10);
+                        // Mantiene otras transformaciones como la rotación inicial
+                        const initialTransform = el.style.transform.replace(/translateY\([^)]+\)/g, '').trim();
+                        el.style.transform = `${initialTransform} translateY(${yPos}px)`;
+                    }
+                });
+            });
+
+            // --- Script para el año del footer ---
+            document.getElementById('year').textContent = new Date().getFullYear();
+        });
+    </script>
+    <!-- ************ FIN DE SCRIPTS ************ -->
+</body>
+</html>

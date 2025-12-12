@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onnutrive - Alimentos que Activan</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ asset('/img/favicon.png') }}">
+
+    <!-- Tipografía Profesional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Iconografía de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+     <!-- Iconografía de Bootstrap -->
+     <link rel="stylesheet" href="./css/style_2.css"> <!-- VERSIÓN 2-->
+    
+    
+  
+</head>
+<body>
+    <!-- NAVEGACIÓN -->
+    <nav id="navbar-viandas" class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid" style="max-width: 1140px;">
+            <a class="navbar-brand" href="/">
+                <img id="nav-logo"  src="./img/logobanner.png" alt="Onnutrive Logo" style="height: 48px; transition: all 0.3s ease;">
+            </a>
+            <button id="mobile-menu-button" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i id="mobile-menu-icon" class="bi bi-list text-success fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false"  style="color: #146742 ;">
+                            Viandas
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/viandas">Viandas Particulares</a></li>
+                            <li><a class="dropdown-item" href="/viandas-empresas">Viandas para Empresas</a></li>
+
+
+                        </ul>
+                    </li>
+                  
+                    <li class="nav-item dropdown">
+                        <a class="nav-link mx-3 dropdown-toggle"  id="navbarDropdownBudines" role="button" data-bs-toggle="dropdown" aria-expanded="false"  style="color: #146742 ;">
+                            Pastelería
+                        </a>
+                        <ul class="dropdown-menu text-center text-lg-start" aria-labelledby="navbarDropdownBudines">
+                            <li><a class="dropdown-item" href="/budines">Budines</a></li>
+                            <li><a class="dropdown-item" href="/snacks">Snacks</a></li>
+                            <li><a class="dropdown-item" href="/postres">Postres</a></li>
+
+
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link nav-viandas-link mx-3" href="#como-pedir" style="color: #146742 ;">Cómo Pedir</a></li>
+                    <li class="nav-item"><a class="nav-link nav-viandas-link mx-3" href="/planes" style="color: #146742 ;">Planes</a></li>
+
+                    
+                    <li class="nav-item"><a class="nav-link nav-viandas-link mx-3" href="/eventos-empresas" style="color: #146742 ;">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link nav-viandas-link mx-3" href="/sobre-nosotros" style="color: #146742 ;">Sobre Nosotros</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+                 <div class="d-lg-none text-center pt-3">
+                    <a href="#contacto" class="cta-button">Pedir Ahora</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="main-content-wrapper pt-5">
+        <main>
+            <!-- SECCIÓN VIANDAS (VERSIÓN ORIGINAL) -->
+            <div id="viandas" class="showcase-section" style="background: white;">
+                <div class="container position-relative">
+                    <div class="showcase-container animate-on-scroll">
+                        <div class="showcase-image">
+                            <img src="./img/viandas/vianda-nueva.png" alt="Plato de vianda saludable con ensalada y pollo">
+                        </div>
+                        <div class="showcase-content">
+                            <img src="./img/sandia-sin-fondo.png"  alt="tomate" class="decorative-element anim-float" style="width: 200px; top: -5%; left: -8%;"  data-speed="2">
+                    <img src="./img/hoja-completa.png" alt="romero" class="decorative-element anim-float-rotate d-none d-lg-block" style="width: 220px; top: -5%; left: -8%;" data-speed="-3.5">
+                    <img src="./img/hojas-sin-fondo.png"  alt="tenedor" class="decorative-element d-none d-lg-block" style="width: 500px; bottom: -55%; right: -5%; transform: rotate(25deg);" data-speed="2">
+
+                    <h2 class="showcase-title">Viandas para Empresas</h2>
+                    <p class="showcase-subtitle">Viandas corporativas frescas, diseñadas para potenciar la energía y el enfoque.</p>
+                    <ul class="showcase-list">
+                    <li><i class="bi bi-graph-up-arrow"></i> <strong>Máximo Rendimiento</strong> </li>
+                    <li><i class="bi bi-shield-check"></i> <strong>Bienestar que se nota</strong></li>
+                    <li><i class="bi bi-hand-thumbs-up-fill"></i> <strong>Satisfacción Garantizada</strong></li>
+                    <li><i class="bi bi-building"></i> <strong>Logística Resuelta</strong> </li>
+                    </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- SECCIÓN CLIENTES (Prueba Social B2B) -->
+            <section id="clientes" class="py-5">
+                <div class="container text-center text-white" >
+                    <h2 class="section-title  animate-on-scroll">Empresas que confían en nosotros</h2>
+                    <p class="section-subtitle  animate-on-scroll" style="animation-delay: 0.1s;">Nos enorgullece ser el socio de alimentación de grandes equipos.</p>
+                    <div class="client-logos-grid animate-on-scroll" style="animation-delay: 0.2s;">
+                        <!-- Logos de Clientes (Placeholders) -->
+                        <img src="./img/Empresas/eco-minera.png" alt="Logo Eco Minera" class="client-logo">
+                        <img src="./img/Empresas/arcor.png" alt="Logo Arcor" class="client-logo">
+                        <img src="./img/Empresas/upcn.png" alt="Logo UPCN Voley" class="client-logo">
+                        <img src="./img/Empresas/galvarini.png" alt="Logo Galvarini" class="client-logo">
+                        <img src="./img/Empresas/argentina-fortescue.png" alt="Logo Argentina Fortescue" class="client-logo">
+                        <img src="./img/Empresas/cimac.png" alt="Logo Cimac" class="client-logo">
+                        <img src="./img/Empresas/los-aromos.png" alt="Logo Los Aromos" class="client-logo">
+                        <img src="./img/Empresas/veja.png" alt="Logo Vejamoreno" class="client-logo">
+                        <img src="./img/Empresas/el-nido.png" alt="Logo el nido" class="client-logo">
+                        <img src="./img/Empresas/albardon.png" alt="Logo Transportes Albardon" class="client-logo">
+                      
+                        <img src="./img/Empresas/komatsu.png"  alt="Logo Komatsu" class="client-logo">
+                        <img src="./img/Empresas/lumiere.png"  alt="Logo Lumiere" class="client-logo">
+                        <img src="./img/Empresas/los-azules.png" alt="Logo Los Azules" class="client-logo">
+                        <img src="./img/Empresas/mercedario.png" alt="Logo Clinica Mercedario" class="client-logo">
+                        <img src="./img/Empresas/credicop.png" alt="Logo Banco Credicoop" class="client-logo">
+                        <img src="./img/Empresas/aviagen.png" alt="Logo Aviagen" class="client-logo">
+                        <img src="./img/Empresas/cartocor.png" alt="Logo Cartocor" class="client-logo">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN ¿CÓMO QUERÉS PEDIR? -->
+            <section id="como-pedir" class="como-pedir-section">
+            <div class="container">
+            <div class="text-center mb-5">
+              <h2 class="section-title animate-on-scroll">¡Activá a tu equipo con On Nutrive!</h2>
+             
+            </div>
+            <div class="row g-4 justify-content-center">
+            <div class="col-lg-9 animate-on-scroll" style="--animation-delay: 0.1s;">
+            <div class="choice-card" style="text-align: left; justify-content: flex-start;">
+            <div>
+           
+            <h3 class="choice-title mt-4" style="text-align: left; font-size: 1.35rem;">Un Proceso Ágil y Personalizado</h3>
+            <p class="choice-text" style="margin-top: 0.5rem;">
+                Cada empleado completa un <strong>formulario de Google Forms</strong> con su selección semanal de menús. De esta forma, pueden elegir las opciones que más le gusten, y nosotros organizamos la producción diaria de forma práctica y personalizada.
+                </p>
+               
+                
+               
+                </div>
+                <div class="text-center mt-4 pt-3">
+                <a href="#contacto" class="cta-button">Consultar por mi Empresa</a>
+                </div>
+                </div>
+                </div>
+                </div>
+                </div>
+                </section>
+                <section id="como-funciona">
+                    <div class="container">
+                    <div class="text-center mb-5 pb-4">
+                   <h2 class="section-title animate-on-scroll">Simple en 3 Pasos</h2>
+                   <p class="section-subtitle animate-on-scroll">Así de fácil activamos a tu equipo.</p>
+                    </div>
+                    
+                    <div class="step-container">
+                    <div class="step-row animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <div class="step-image">
+                                                <img src="./img/paso 1.png" alt="Contacto Empresa Onnutrive">
+                    </div>
+                    <div class="step-content">
+                    <h3>Activamos tu Empresa</h3>
+                    <p>Contactanos para dar de alta a tu compañía. Definimos las opciones de menú y la logística de entrega.</p>
+                    <div class="mt-5 animate-on-scroll">
+                    <a href="#contacto" class="cta-button">
+                    Consultar Ahora
+                    </a>
+                    </div>
+                    </div>
+                    </div>
+                    
+                    <div class="step-row step-row--reverse animate-on-scroll">
+                   <div class="step-number">2</div>
+                    <div class="step-image" >
+                                                <img src="./img/servicios/formulario.png" style="border-radius: 20px;" alt="Selección de viandas por formulario">
+                    </div>
+                    <div class="step-content">
+                    <h3>Cada Empleado Elige</h3>
+                    <p>Enviamos un <strong>Google Form</strong> semanal. Cada persona completa su selección de menú de forma práctica y personalizada.</p>
+                    </div>
+                    </div>
+                    
+                    <div class="step-row animate-on-scroll">
+                   <div class="step-number">3</div>
+                    <div class="step-image">
+                                                 _<img src="./img/viandas/auto-sin-fondo.png" style="border-radius: 20px;" alt="Entrega de viandas en empresa">
+                    </div>
+                    <div class="step-content">
+                    <h3>Producción y Entrega</h3>
+                    <p>Producimos sin desperdicio y entregamos las viandas en tu oficina, listas para activar la jornada laboral.</p>
+                    
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+                    </section>
+            
+            
+
+             
+          
+            
+            
+            
+            <!-- SECCIÓN CONTACTO -->
+            <section id="contacto" class="text-white py-5">
+                <div class="container text-center" style="max-width: 768px;">
+                    <h2 class=" animate-on-scroll" style="color: white;">Activa tu bienestar hoy</h2>
+                    <p class="section-subtitle text-light animate-on-scroll mt-4">¿Listo para empezar a comer rico y saludable? <br> Toca el botón para chatear con nosotros y hacer tu pedido.</p>
+                    <div class="mt-5 animate-on-scroll">
+                        <a href="https://wa.me/542645820093?text=Hola%20Onnutrive%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20viandas%20y%20planes." target="_blank" class="cta-button-whatsapp">
+                            <i class="bi bi-whatsapp me-3"></i>
+                            Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container py-5">
+                <div class="row g-4 text-center text-lg-start">
+                    <div class="col-lg-3 col-md-6">
+                        <img src="./img/logobanner.png" alt="Onnutrive Logo Color" style="height: 48px;" class="mx-auto mx-lg-0">
+                        <p class="mt-3 text-secondary">Alimentos que activan.</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Explorar</h4>
+                        <ul class="footer-links">
+                            <li><a href="#nosotros">Quiénes Somos</a></li>
+                            <li><a href="#viandas">Servicios</a></li>
+                            <li><a href="#planes">Planes</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Legal</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Términos y Condiciones</a></li>
+                            <li><a href="#">Política de Privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Contacto</h4>
+                        <ul class="footer-links">
+                            <li><i class="bi bi-geo-alt-fill me-2"></i>Paula Albarracín 743 sur, San Juan</li>
+                            <li><i class="bi bi-whatsapp me-2"></i>264 582 0093</li>
+                        </ul>
+                        <div class="mt-3">
+                            <a href="#" class="social-icon me-2"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-top mt-5 pt-4 text-center text-secondary small">
+                    <p>&copy; <span id="year"></span> Onnutrive. Todos los derechos reservados.</p>
+                    <p class="mt-1">Desarrollado por <a href="http://grupoxamanen.com.ar" target="_blank">Grupo Xamanen</a></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Scripts Personalizados -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Cierre del menú móvil al hacer clic en un enlace ---
+            const navLinks = document.querySelectorAll('#navbarNav .nav-link');
+            const navCollapse = document.querySelector('.navbar-collapse.collapse');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                   if (navCollapse.classList.contains('show')) {
+                       new bootstrap.Collapse(navCollapse).hide();
+                   }
+                });
+            });
+
+            // --- Script para Animaciones al Hacer Scroll ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Si el elemento ya se animó, deja de observarlo para mejorar el rendimiento
+                        if (entry.target.classList.contains('slide-from-left') || entry.target.classList.contains('slide-from-right') || entry.target.classList.contains('animate-on-scroll')) {
+                            observer.unobserve(entry.target);
+                        }
+                    }
+                });
+            }, {
+                threshold: 0.2
+            });
+            
+            document.querySelectorAll('.animate-on-scroll, .slide-from-left, .slide-from-right').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // --- Script para el año del footer ---
+            document.getElementById('year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>

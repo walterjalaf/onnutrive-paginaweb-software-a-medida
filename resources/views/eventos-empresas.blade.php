@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onnutrive Corporativo - Catering y Delivery para Empresas</title>
+    
+    <!-- Favicon (Usando el logo de Onnutrive) -->
+    <link rel="icon" type="image/png" href="{{ asset('/img/favicon.png') }}">
+
+    <!-- Tipografía Profesional (del código de referencia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Iconografía de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/style_2.css"> <!-- VERSIÓN 2-->
+    
+    
+  
+   
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid" style="max-width: 1140px;">
+            <a class="navbar-brand" href="/">
+                <!-- Logo de Placeholder, se cambia con JS -->
+                <img id="nav-logo" src="./img/logo-blanco.png" alt="Onnutrive Logo" style="height: 48px; transition: all 0.3s ease;">
+            </a>
+            <button id="mobile-menu-button" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i id="mobile-menu-icon" class="bi bi-list text-white fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <!-- Enlaces actualizados para B2B -->
+                    <li class="nav-item"><a class="nav-link mx-3" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link mx-3" href="#catering">Catering</a></li>
+                    <li class="nav-item"><a class="nav-link mx-3" href="#coffee-breaks">Coffee Breaks</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link mx-3" href="#delivery">Delivery</a></li> -->
+                    <li class="nav-item"><a class="nav-link mx-3" href="#clientes">Clientes</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="#contacto-eventos" class="cta-button">Cotizar Ahora</a>
+                </div>
+                 <div class="d-lg-none text-center pt-3">
+                    <a href="#contacto-eventos" class="cta-button">Cotizar Ahora</a>
+                 </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (Enfoque B2B)
+    <header class="hero-video-background">
+        <video playsinline autoplay muted loop id="bgvideo">
+            <source src="./img/videos/proceso.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-center">
+            
+        </div>
+    </header) 
+    -->
+
+    <div class="main-content-wrapper">
+        <main>
+            
+            <!-- SECCIÓN 1: CATERING (ÉNFASIS) -->
+            <section id="catering" class="showcase-section">
+                <div class="container position-relative">
+                    <!-- Elementos decorativos -->
+                    <img src="./img/hojas-sin-fondo.png" alt="hoja" class="decorative-element anim-float-rotate" style="width: 150px; top: -5%; left: -8%;" data-speed="2">
+                    <img src="./img/general-sin-fondo.png" alt="tomate" class="decorative-element anim-float d-none d-lg-block" style="width: 120px; bottom: -5%; left: 15%;" data-speed="-1.5">
+
+                    <!-- Tarjeta 1: Catering -->
+                    <div class="showcase-container animate-on-scroll">
+                        <div class="showcase-image">
+                            <!-- Imagen de Catering (del brochure) -->
+                            <img src="./img/eventos/mesa-catering.png" alt="Mesa de catering saludable de Onnutrive">
+                        </div>
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Catering & Eventos</h2>
+                            <p class="showcase-subtitle">Opciones saludables y deliciosas para tus reuniones y eventos.</p>
+                            <ul class="showcase-list">
+                                <li><i class="bi bi-calendar-check"></i> Jornadas de Capacitación</li>
+                                <li><i class="bi bi-people-fill"></i> Reuniones de Directorio</li>
+                                <li><i class="bi bi-bar-chart-fill"></i> Eventos de Team Building</li>
+                                <li><i class="bi bi-cup-hot-fill"></i> Desayunos de Trabajo</li>
+                            </ul>
+                            <div class="mt-5 text-center">
+                                <a href="#contacto-eventos" class="cta-button">Cotizar Catering</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN 2: COFFEE BREAKS (ÉNFASIS) -->
+            <section id="coffee-breaks" class="showcase-section" style="background-color: var(--brand-cream);">
+                 <div class="container position-relative">
+                    <!-- Elementos decorativos -->
+                    <img src="./img/hojas-sin-fondo.png" alt="cafe" class="decorative-element anim-float d-none d-lg-block" style="width: 100px; top: -8%; right: -5%;" data-speed="2.5">
+                    <img src="./img/hojas-sin-fondo.png" alt="croissant" class="decorative-element anim-float-rotate" style="width: 150px; bottom: 10%; left: -5%;" data-speed="-1">
+
+                    <!-- Tarjeta 2: Coffee Breaks (Invertida) -->
+                    <div class="showcase-container showcase-container--reverse animate-on-scroll">
+                        <div class="showcase-image">
+                            <img src="./img/servicios/coffe.png" alt="Snacks y café para coffee break">
+                        </div>
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Coffee Breaks</h2>
+                            <p class="showcase-subtitle">La pausa perfecta para activar la productividad de tu equipo.</p>
+                            <ul class="showcase-list">
+                                <li><i class="bi bi-lightning-charge-fill"></i> Snacks nutritivos y energéticos</li>
+                                <li><i class="bi bi-brightness-high-fill"></i> Platos frescos y bocadillos</li>
+                                <li><i class="bi bi-hand-thumbs-up-fill"></i> Sabroso, saludable y práctico</li>
+                                <li><i class="bi bi-clock-fill"></i> Puntualidad y servicio de calidad</li>
+                            </ul>
+                            <div class="mt-5 text-center">
+                                <a href="#contacto-eventos" class="cta-button">Pedir Coffee Break</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 3: DELIVERY CORPORATIVO -->
+            <!-- <section id="delivery" class="showcase-section">
+                <div class="container position-relative">
+                 
+                    <img src="img/mancha-sin-fondo.png" alt="palta" class="decorative-element anim-float" style="width: 150px; top: -5%; right: -2%;" data-speed="1.5">
+
+                 
+                    <div class="showcase-container animate-on-scroll">
+                        <div class="showcase-image">
+                            
+                            <img src="./img/servicios/d2.png" alt="Viandas saludables de Onnutrive">
+                        </div>
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Delivery Corporativo</h2>
+                            <p class="showcase-subtitle">Planes nutricionales y viandas en la puerta de tu empresa.</p>
+                            <ul class="showcase-list">
+                                <li><i class="bi bi-truck"></i> Conveniencia y puntualidad</li>
+                                <li><i class="bi bi-person-workspace"></i> Ahorra tiempo a tu personal</li>
+                                <li><i class="bi bi-clipboard-heart-fill"></i> Alimentación balanceada sin esfuerzo</li>
+                                <li><i class="bi bi-arrow-repeat"></i> Menús frescos elaborados día a día</li>
+                            </ul>
+                            <div class="mt-5 text-center">
+                                <a href="#contacto-eventos" class="cta-button">Consultar Delivery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section> -->
+
+            <!-- SECCIÓN 4: CLIENTES (Prueba Social B2B) -->
+            <section id="clientes" class="py-5">
+                <div class="container text-center text-white">
+                    <h2 class="section-title  animate-on-scroll">Empresas que confían en nosotros</h2>
+                    <p class="section-subtitle  animate-on-scroll" style="animation-delay: 0.1s;">Nos enorgullece ser el socio de alimentación de grandes equipos.</p>
+                    <div class="client-logos-grid animate-on-scroll" style="animation-delay: 0.2s;">
+                        <!-- Logos de Clientes (Placeholders) -->
+                        <img src="./img/Empresas/eco-minera.png" alt="Logo Eco Minera" class="client-logo">
+                        <img src="./img/Empresas/arcor.png" alt="Logo Arcor" class="client-logo">
+                        <img src="./img/Empresas/upcn.png" alt="Logo UPCN Voley" class="client-logo">
+                        <img src="./img/Empresas/galvarini.png" alt="Logo Galvarini" class="client-logo">
+                        <img src="./img/Empresas/argentina-fortescue.png" alt="Logo Argentina Fortescue" class="client-logo">
+                        <img src="./img/Empresas/cimac.png" alt="Logo Cimac" class="client-logo">
+                        <img src="./img/Empresas/los-aromos.png" alt="Logo Los Aromos" class="client-logo">
+                        <img src="./img/Empresas/veja.png" alt="Logo Vejamoreno" class="client-logo">
+                        <img src="./img/Empresas/el-nido.png" alt="Logo el nido" class="client-logo">
+                        <img src="./img/Empresas/albardon.png" alt="Logo Transportes Albardon" class="client-logo">
+                      
+                        <img src="./img/Empresas/komatsu.png"  alt="Logo Komatsu" class="client-logo">
+                        <img src="./img/Empresas/lumiere.png"  alt="Logo Lumiere" class="client-logo">
+                        <img src="./img/Empresas/los-azules.png" alt="Logo Los Azules" class="client-logo">
+                        <img src="./img/Empresas/mercedario.png" alt="Logo Clinica Mercedario" class="client-logo">
+                        <img src="./img/Empresas/credicop.png" alt="Logo Banco Credicoop" class="client-logo">
+                        <img src="./img/Empresas/aviagen.png" alt="Logo Aviagen" class="client-logo">
+                        <img src="./img/Empresas/cartocor.png" alt="Logo Cartocor" class="client-logo">
+                    </div>
+                </div>
+            </section>
+
+           <!-- SECCIÓN 5: FORMULARIO DE CONTACTO -->
+           <section id="contacto-eventos">
+             <div class="container" style="max-width: 800px;">
+            <h2 class="section-title text-center animate-on-scroll ">Activa tu bienestar hoy</h2>
+            <p class="section-subtitle text-center animate-on-scroll " style="animation-delay: 0.1s;">
+             ¿Listo para empezar a comer rico y saludable? <br>
+             Completa el formulario para enviarnos tu pedido por WhatsApp.
+             </p>
+            
+         <!-- Formulario de Contacto (MODIFICADO) -->
+          <!-- Se quita 'action' y 'method', se añade 'id' para el script -->
+           <form id="contactForm" class="contact-form animate-on-scroll " style="animation-delay: 0.2s; border-radius: 2px black    ;">
+            <div class="row g-3">
+            <!-- Datos de Contacto -->
+            <div class="col-md-6">
+            <label for="empresa" class="form-label">Nombre  y Apellido</label>
+             <input type="text" class="form-control" id="empresa" required>
+           </div>
+             <div class="col-md-6">
+             <label for="email" class="form-label">Email (Para seguimiento)</label>
+            <input type="email" class="form-control" id="email" required>
+           </div>
+           
+             <!-- Campos Específicos Solicitados -->
+             <div class="col-md-6">
+             <label for="tipo_evento" class="form-label">Tipo de Evento o Servicio</label>
+            <select id="tipo_evento" class="form-select" required>
+            <option value="" selected disabled>Selecciona una opción...</option>
+           <option value="Coffee Break">Coffee Break</option>
+             <option value="Catering para Reunión">Catering para Reunión</option>
+             <option value="Catering para Jornada/Capacitación">Catering para Jornada/Capacitación</option>
+           <option value="Delivery de Viandas Corporativo">Delivery de Viandas Corporativo</option>
+          <option value="Otro Evento">Otro Evento</option>
+          </select>
+            </div>
+         <div class="col-md-3">
+            <label for="cantidad_personas" class="form-label">Cant. Personas</label>
+          <input type="number" class="form-control" id="cantidad_personas" min="1" placeholder="Aprox.">
+          </div>
+           <div class="col-md-3">
+           <label for="fecha_evento" class="form-label">Fecha Evento</label>
+           <input type="date" class="form-control" id="fecha_evento">
+            </div>
+            
+            <!-- Mensaje -->
+           <div class="col-12">
+           <label for="mensaje" class="form-label">Mensaje Adicional</label>
+           <textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntanos más detalles, horarios, o si hay restricciones alimentarias..."></textarea>
+           </div>
+            
+             <!-- Botón de Envío (MODIFICADO) -->
+            <div class="col-12 text-center mt-4">
+            <button type="submit" class="cta-button whatsapp">
+             <i class="bi bi-whatsapp me-2"></i>Enviar por WhatsApp
+            </button>
+           </div>
+           </div>
+            </form>
+           </div>
+            </section>
+        </main>
+        
+        <!-- FOOTER (de referencia) -->
+        <footer class="footer">
+            <div class="container py-5">
+                <div class="row g-4 text-center text-lg-start">
+                    <div class="col-lg-3 col-md-6">
+                        <img src="./img/logobanner.png" alt="Onnutrive Logo Color" style="height: 48px; filter: brightness(0) invert(1) brightness(0.2) sepia(1) hue-rotate(100deg) saturate(1.5);" class="mx-auto mx-lg-0">
+                        <p class="mt-3 text-secondary">Alimentos que activan.</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Nuestros Servicios</h4>
+                        <ul class="footer-links">
+                            <li><a href="#catering">Catering y Eventos</a></li>
+                            <li><a href="#coffee-breaks">Coffee Breaks</a></li>
+                            <li><a href="#delivery">Delivery Corporativo</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Empresa</h4>
+                        <ul class="footer-links">
+                            <li><a href="#clientes">Clientes</a></li>
+                            <li><a href="#">Sobre Nosotros</a></li>
+                            <li><a href="#contacto-eventos">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Contacto</h4>
+                        <ul class="footer-links">
+                            <!-- Datos del Brochure -->
+                            <li><i class="bi bi-geo-alt-fill me-2"></i>Paula Albarracín 727 sur, San Juan</li>
+                            <li><i class="bi bi-whatsapp me-2"></i>264 582 0093</li>
+                        </ul>
+                        <div class="mt-3">
+                            <a href="https://www.instagram.com/onnutrive" target="_blank" class="social-icon me-2"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-top mt-5 pt-4 text-center text-secondary small">
+                    <p>&copy; <span id="year"></span> Onnutrive. Todos los derechos reservados.</p>
+                    <p class="mt-1">Desarrollado por <a href="http://grupoxamanen.com.ar" target="_blank">Grupo Xamanen</a></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Scripts Personalizados (de referencia, limpiados) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navbar = document.getElementById('navbar');
+            const navLogo = document.getElementById('nav-logo');
+            const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+            
+            // URLs de los logos para el efecto de scroll
+            const logoBlanco = './img/logo-blanco.png';
+            const logoColor = './img/logobanner.png';
+
+            // --- Script para Navbar con Scroll ---
+            function handleNavScroll() {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                    navLogo.src = logoColor;
+                    mobileMenuIcon.classList.remove('text-white');
+                    mobileMenuIcon.classList.add('text-success'); // Verde de Bootstrap
+                } else {
+                    navbar.classList.remove('scrolled');
+                    navLogo.src = logoBlanco;
+                    mobileMenuIcon.classList.add('text-white');
+                    mobileMenuIcon.classList.remove('text-success');
+                }
+            }
+            window.addEventListener('scroll', handleNavScroll);
+            handleNavScroll(); // Ejecutar al cargar
+
+            // --- Cierre del menú móvil al hacer clic en un enlace ---
+            const navLinks = document.querySelectorAll('#navbarNav .nav-link');
+            const navCollapse = document.querySelector('.navbar-collapse.collapse');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                   if (navCollapse.classList.contains('show')) {
+                       new bootstrap.Collapse(navCollapse).hide();
+                   }
+                });
+            });
+
+            // --- Script para Animaciones al Hacer Scroll ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+            
+            // --- Script para Parallax en elementos decorativos ---
+            const decorativeElements = document.querySelectorAll('.decorative-element');
+            window.addEventListener('scroll', () => {
+                const scrollY = window.scrollY;
+                decorativeElements.forEach(el => {
+                    const rect = el.parentElement.getBoundingClientRect();
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
+                        const speed = el.dataset.speed;
+                        const yPos = -(scrollY * speed / 10);
+                        const initialTransform = el.style.transform.replace(/translateY\([^)]+\)/g, '').trim();
+                        el.style.transform = `${initialTransform} translateY(${yPos}px)`;
+                    }
+                });
+            });
+
+            // --- Script para el año del footer ---
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+             // --- Script para el año del footer ---
+           document.getElementById('year').textContent = new Date().getFullYear();
+
+// --- NUEVO SCRIPT: Formulario de Contacto a WhatsApp ---
+const contactForm = document.getElementById('contactForm');
+ if (contactForm) {
+ contactForm.addEventListener('submit', function(event) {
+event.preventDefault(); // Evitar el envío normal
+
+ // 1. Obtener valores
+ const empresa = document.getElementById('empresa').value;
+ const email = document.getElementById('email').value;
+const tipoEventoSelect = document.getElementById('tipo_evento');
+const tipoEvento = tipoEventoSelect.options[tipoEventoSelect.selectedIndex].text;
+const cantidadPersonas = document.getElementById('cantidad_personas').value;
+ const fechaEvento = document.getElementById('fecha_evento').value;
+ const mensaje = document.getElementById('mensaje').value;
+
+ // 2. Número de WhatsApp (tomado del footer)
+// Formato internacional para Argentina: 54 + 9 (para celular) + 264 582 0093
+const whatsappNumber = '5492645820093'; 
+
+// 3. Construir el mensaje
+ let messageBody = `Hola Onnutrive, me gustaría solicitar una propuesta:\n\n`;
+ messageBody += `*Empresa/Contacto:* ${empresa}\n`;
+ messageBody += `*Email de Contacto:* ${email}\n`;
+ messageBody += `*Tipo de Servicio:* ${tipoEvento}\n`;
+
+if (cantidadPersonas) {
+messageBody += `*Cantidad de Personas:* ${cantidadPersonas}\n`;
+}
+ if (fechaEvento) {
+ messageBody += `*Fecha del Evento:* ${fechaEvento}\n`;
+}
+ if (mensaje) {
+messageBody += `*Mensaje Adicional:*\n${mensaje}\n`;
+ }
+
+// 4. Codificar mensaje para URL
+ const encodedMessage = encodeURIComponent(messageBody);
+
+ // 5. Crear URL y abrir
+ const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+ window.open(whatsappURL, '_blank');
+ });
+ }
+        });
+    </script>
+</body>
+</html>
